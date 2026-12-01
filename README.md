@@ -151,6 +151,7 @@ The full list is also available as [`600-open-source-projects-notion.csv`](600-o
 | 561 | [Apache Solr](https://github.com/apache/solr) | Search platform |
 | 562 | [Vespa](https://github.com/vespa-engine/vespa) | Search and recommendation engine |
 | 601 | [ripgrep](https://github.com/BurntSushi/ripgrep) | Fast line-oriented search tool. |
+| 611 | [Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) | Claude Code plugin for technical SEO audits and AI search visibility. |
 
 ## Data / Analytics
 
