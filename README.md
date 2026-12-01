@@ -7,7 +7,7 @@
 
 A curated list of 600+ open source projects across categories like productivity, dev tools, AI/ML, design, data, and more.
 
-**Total:** 610 projects across 10 categories.
+**Total:** 611 projects across 10 categories.
 
 The full list is also available as [`600-open-source-projects-notion.csv`](600-open-source-projects-notion.csv) for importing into Notion or any spreadsheet tool.
 
@@ -447,6 +447,7 @@ The full list is also available as [`600-open-source-projects-notion.csv`](600-o
 | 599 | [Transformers](https://github.com/huggingface/transformers) | ML model library |
 | 600 | [Diffusers](https://github.com/huggingface/diffusers) | Diffusion models library |
 | 604 | [scikit-learn](https://github.com/scikit-learn/scikit-learn) | Machine learning library for Python. |
+| 611 | [Orkas](https://github.com/Orkas-AI/Orkas) | Local-first desktop workspace for coordinating specialist AI agents. |
 
 ## DevOps / Infrastructure
 
